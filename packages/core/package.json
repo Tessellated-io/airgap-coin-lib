@@ -48,7 +48,7 @@
     "bitcoinjs-lib": "5.2.0",
     "libsodium-wrappers": "0.7.6",
     "long": "^5.2.0",
-    "protobufjs": "^6.11.2"
+    "protobufjs": "^8.8.1"
   },
   "localDependencies": {
     "@taquito/local-forging": "8.0.1-beta.1",
